@@ -3,4 +3,4 @@
 - [[Home]]
 - Classes
   - [[ItemBuilder]]
-  - [GuiBuilder]]
+  - [[GuiBuilder]]
