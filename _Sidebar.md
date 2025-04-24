@@ -9,3 +9,6 @@
   - [[MSSQLTemplate]]
   - [[MySQLTemplateVelocity]]
   - [[MSSQLTemplateVelocity]]
+  - [[AdvancedTabCompleter]]
+- [[FAQ]]
+- [Discord](https://dc.codeblocksmc.de)
