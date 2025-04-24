@@ -4,3 +4,8 @@
 - Classes
   - [[ItemBuilder]]
   - [[GuiBuilder]]
+  - [[LocUtil]]
+  - [[MySQLTemplate]]
+  - [[MSSQLTemplate]]
+  - [[MySQLTemplateVelocity]]
+  - [[MSSQLTemplateVelocity]]
