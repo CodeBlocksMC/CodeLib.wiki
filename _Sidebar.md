@@ -1,8 +1,9 @@
 # 📖 Table of Contents
 
 - [[Home]]
-- [[Location Wrapping]]
 - [[Migrating to CodeLib 4]]
+- [[Location Wrapping]]
+- [[Using the SQL API]]
 - Classes
   - [[ItemBuilder]]
   - [[GuiBuilder]]
