@@ -1,6 +1,7 @@
 # 📖 Table of Contents
 
 - [[Home]]
+- [[Location Wrapping]]
 - Classes
   - [[ItemBuilder]]
   - [[GuiBuilder]]
